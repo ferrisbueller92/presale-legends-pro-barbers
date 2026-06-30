@@ -1,0 +1,48 @@
+/* LEGENDS PRO BARBERS — design tokens. Near-black + gold. Premium/luxe barbershop.
+   Palette: onyx base + rich gold accent + warm parchment.
+   DISTINCT from IPOH (charcoal/brass/Barlow Condensed → onyx/gold/Cinzel+Inter). */
+:root{
+  /* palette — near-black + gold */
+  --onyx:       #0C0C0C;   /* near-black ground */
+  --onyx-2:     #131313;   /* section dark alt */
+  --onyx-3:     #1D1D1D;   /* card surface */
+  --paper:      #FFFFFF;
+  --parchment:  #F4EFE0;   /* warm off-white light sections */
+  --parchment-2:#EAE3CF;   /* slightly deeper warm */
+  --gold:       #C8A132;   /* rich gold — signature accent */
+  --gold-deep:  #9A7A1F;   /* deep gold */
+  --gold-light: #E6C86A;   /* highlight gold */
+  --cream:      #E4D9BE;   /* warm text on dark */
+  --cream-soft: #988C76;   /* muted text on dark */
+  --ink:        #1A1510;   /* body text on light */
+  --ink-soft:   #6A5F52;   /* muted text on light */
+  --line:       rgba(255,255,255,.07);
+  --line-light: rgba(26,21,16,.10);
+  --line-soft:  rgba(26,21,16,.06);
+
+  /* type — elegant serif display + clean modern body */
+  --f-display: "Cinzel", "Times New Roman", Georgia, serif;
+  --f-body:    "Inter", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:  clamp(3rem, 8vw, 6.8rem);
+  --t-h2:    clamp(2rem, 4.5vw, 3.4rem);
+  --t-h3:    clamp(1.2rem, 1.8vw, 1.55rem);
+  --t-mega:  clamp(2.8rem, 6vw, 5.2rem);
+  --t-body:  1.04rem;
+  --t-kicker:.68rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7.5rem);
+  --maxw:1180px;
+
+  /* radii — clean, refined */
+  --r-sm:3px; --r-md:6px; --r-lg:12px; --r-pill:999px;
+
+  /* shadows — deep */
+  --shadow-soft: 0 24px 64px -28px rgba(0,0,0,.75);
+  --shadow-card: 0 12px 32px -18px rgba(0,0,0,.5);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
